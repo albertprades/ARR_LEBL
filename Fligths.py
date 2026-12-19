@@ -315,7 +315,9 @@ def read_bbdd(fecha):
         user=os.getenv("DB_USER"),
         password=os.getenv("DB_PASSWORD"),
         database=os.getenv("DB_NAME"),
-        port=3306
+        port=3306,
+        charset="utf8mb4",
+        collation="utf8mb4_general_ci"
     )
 
     if not connection.is_connected():
@@ -436,7 +438,9 @@ def get_available_dates():
         user=os.getenv("DB_USER"),
         password=os.getenv("DB_PASSWORD"),
         database=os.getenv("DB_NAME"),
-        port=3306
+        port=3306,
+        charset="utf8mb4",
+        collation="utf8mb4_general_ci"
     )
 
     cursor = connection.cursor()
